@@ -1,1 +1,0 @@
-# Zero third-party dependencies — BriefReady Python Edition uses the Python 3.10+ standard library only (tkinter, re, json, html, dataclasses, argparse, pathlib).
