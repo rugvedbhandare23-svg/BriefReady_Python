@@ -1,0 +1,1080 @@
+[
+ {
+  "text": "Build a modern website quickly",
+  "findings": [
+   [
+    "scope",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "features",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "content",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "deadline",
+    "unclear",
+    "quickly",
+    23
+   ],
+   [
+    "budget",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "design",
+    "unclear",
+    "modern",
+    8
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ]
+  ],
+  "questions": [
+   [
+    "scope",
+    "How many pages or screens do you need, and what is each one for?",
+    5
+   ],
+   [
+    "features",
+    "What must the product do on day one, and what can wait?",
+    5
+   ],
+   [
+    "deadline",
+    "What exact date does this need to be finished by? “quickly” isn’t a date.",
+    5
+   ],
+   [
+    "content",
+    "Who provides the text, images and logo, and by when?",
+    4
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "budget",
+    "What budget range do you have in mind?",
+    3
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ]
+  ],
+  "ready": 5,
+  "type": "Website",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR WEBSITE\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: How many pages or screens do you need, and what is each one for?\n   (Why it matters: A 3-page site and a 12-page site are priced and scheduled very differently.)\nA1: \n\nQ2 [High]: What must the product do on day one, and what can wait?\n   (Why it matters: Unlisted features turn into surprise work after the quote.)\nA2: \n\nQ3 [High]: What exact date does this need to be finished by? “quickly” isn’t a date.\n   (You wrote: “quickly”)\nA3: \n\nQ4 [High]: Who provides the text, images and logo, and by when?\n   (Why it matters: Late or missing content is the most common cause of delay.)\nA4: \n\nQ5 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA5: \n\nQ6 [Medium]: What budget range do you have in mind?\n   (Why it matters: Scope that doesn’t fit the budget is found out too late.)\nA6: \n\nQ7 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA7: \n\nQ8 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA8: \n",
+  "brief": "# Project brief: Website\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** To be confirmed\n- **Features:** To be confirmed\n- **Content & assets:** To be confirmed\n- **Deadline:** To be confirmed\n- **Budget:** To be confirmed\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** To be confirmed\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] To be confirmed: pages / screens\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] To be confirmed: deadline\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: features\n- [ ] To be confirmed: definition of done\n\n## Original request\n> Build a modern website quickly\n"
+ },
+ {
+  "text": "Hi! I run a bakery in Pune. We need a 5-page website (home, menu, about, gallery, contact) with online ordering and a contact form, ready by 20 March. I’ll send the photos and logo, you write the copy. Budget around ₹40,000. Something clean, like ruchi.in. WordPress is fine. 2 rounds of revisions.",
+  "findings": [
+   [
+    "scope",
+    "confirmed",
+    "5-page",
+    38
+   ],
+   [
+    "features",
+    "confirmed",
+    "online ordering",
+    96
+   ],
+   [
+    "features",
+    "confirmed",
+    "contact form",
+    118
+   ],
+   [
+    "features",
+    "confirmed",
+    "gallery",
+    73
+   ],
+   [
+    "features",
+    "confirmed",
+    "menu",
+    60
+   ],
+   [
+    "content",
+    "confirmed",
+    "I’ll send the photos and logo",
+    151
+   ],
+   [
+    "content",
+    "confirmed",
+    "you write the copy",
+    182
+   ],
+   [
+    "deadline",
+    "confirmed",
+    "by 20 March",
+    138
+   ],
+   [
+    "budget",
+    "confirmed",
+    "₹40,000",
+    216
+   ],
+   [
+    "design",
+    "confirmed",
+    "like ruchi.in",
+    242
+   ],
+   [
+    "design",
+    "unclear",
+    "clean",
+    235
+   ],
+   [
+    "platform",
+    "confirmed",
+    "WordPress",
+    257
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "confirmed",
+    "2 rounds of revisions",
+    276
+   ],
+   [
+    "hosting",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ]
+  ],
+  "questions": [
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "design",
+    "“clean” means different things to different people. Can you share two or three sites you like, or your brand colours?",
+    3
+   ],
+   [
+    "hosting",
+    "Who provides and pays for the domain and hosting?",
+    2
+   ],
+   [
+    "payment",
+    "How and when will payment be made (deposit, milestones)?",
+    2
+   ]
+  ],
+  "ready": 70,
+  "type": "Website",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR WEBSITE\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA1: \n\nQ2 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA2: \n\nQ3 [Medium]: “clean” means different things to different people. Can you share two or three sites you like, or your brand colours?\n   (You wrote: “clean”)\nA3: \n\nQ4 [Low]: Who provides and pays for the domain and hosting?\n   (Why it matters: Launch day stalls if nobody owns this.)\nA4: \n\nQ5 [Low]: How and when will payment be made (deposit, milestones)?\n   (Why it matters: Agreeing terms first avoids awkward chasing later.)\nA5: \n",
+  "brief": "# Project brief: Website\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** “5-page”\n- **Features:** “online ordering”; “contact form”; “gallery”; “menu”\n- **Content & assets:** “I’ll send the photos and logo”; “you write the copy”\n- **Deadline:** “by 20 March”\n- **Budget:** “₹40,000”\n- **Look & feel:** “like ruchi.in”\n- **Platform / tech:** “WordPress”\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** “2 rounds of revisions”\n- **Hosting & domain:** To be confirmed\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] Payments / ordering: “online ordering”\n- [ ] Contact form: “contact form”\n- [ ] Gallery / portfolio: “gallery”\n- [ ] Menu page: “menu”\n- [ ] Pages / screens: “5-page”\n- [ ] Platform / tech: “WordPress”\n- [ ] Content & assets: “I’ll send the photos and logo”; “you write the copy”\n- [ ] Deadline: “by 20 March”\n- [ ] Look & feel: “like ruchi.in”\n- [ ] Revisions: “2 rounds of revisions”\n- [ ] To be confirmed: definition of done\n\n## Original request\n> Hi! I run a bakery in Pune. We need a 5-page website (home, menu, about, gallery, contact) with online ordering and a contact form, ready by 20 March. I’ll send the photos and logo, you write the copy. Budget around ₹40,000. Something clean, like ruchi.in. WordPress is fine. 2 rounds of revisions.\n"
+ },
+ {
+  "text": "hey can u build me an app like uber for dog walkers?? needs to be simple n fast, i have some designs somewhere, launch asap. budget is tight. maybe also a website later etc",
+  "findings": [
+   [
+    "scope",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "features",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "content",
+    "unclear",
+    "designs",
+    93
+   ],
+   [
+    "deadline",
+    "unclear",
+    "fast",
+    75
+   ],
+   [
+    "deadline",
+    "unclear",
+    "asap",
+    119
+   ],
+   [
+    "budget",
+    "unclear",
+    "budget is tight",
+    125
+   ],
+   [
+    "design",
+    "unclear",
+    "like uber",
+    26
+   ],
+   [
+    "design",
+    "unclear",
+    "simple",
+    66
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "other",
+    "unclear",
+    "some",
+    88
+   ],
+   [
+    "other",
+    "unclear",
+    "somewhere",
+    101
+   ],
+   [
+    "other",
+    "unclear",
+    "maybe",
+    142
+   ],
+   [
+    "other",
+    "unclear",
+    "later",
+    163
+   ],
+   [
+    "other",
+    "unclear",
+    "etc",
+    169
+   ]
+  ],
+  "questions": [
+   [
+    "scope",
+    "How many pages or screens do you need, and what is each one for?",
+    5
+   ],
+   [
+    "features",
+    "What must the product do on day one, and what can wait?",
+    5
+   ],
+   [
+    "deadline",
+    "What exact date does this need to be finished by? “fast” isn’t a date.",
+    5
+   ],
+   [
+    "deadline",
+    "What exact date does this need to be finished by? “asap” isn’t a date.",
+    5
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "content",
+    "You mention “designs”. Who supplies it, in what form, and by when?",
+    4
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ]
+  ],
+  "ready": 9,
+  "type": "App",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR APP\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: How many pages or screens do you need, and what is each one for?\n   (Why it matters: A 3-page site and a 12-page site are priced and scheduled very differently.)\nA1: \n\nQ2 [High]: What must the product do on day one, and what can wait?\n   (Why it matters: Unlisted features turn into surprise work after the quote.)\nA2: \n\nQ3 [High]: What exact date does this need to be finished by? “fast” isn’t a date.\n   (You wrote: “fast”)\nA3: \n\nQ4 [High]: What exact date does this need to be finished by? “asap” isn’t a date.\n   (You wrote: “asap”)\nA4: \n\nQ5 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA5: \n\nQ6 [High]: You mention “designs”. Who supplies it, in what form, and by when?\n   (You wrote: “designs”)\nA6: \n\nQ7 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA7: \n\nQ8 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA8: \n",
+  "brief": "# Project brief: App\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** To be confirmed\n- **Features:** To be confirmed\n- **Content & assets:** To be confirmed\n- **Deadline:** To be confirmed\n- **Budget:** To be confirmed\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** To be confirmed\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] To be confirmed: pages / screens\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] To be confirmed: deadline\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: features\n- [ ] To be confirmed: definition of done\n\n## Original request\n> hey can u build me an app like uber for dog walkers?? needs to be simple n fast, i have some designs somewhere, launch asap. budget is tight. maybe also a website later etc\n"
+ },
+ {
+  "text": "ASAP bhai ek landing page chahiye next week tak. 20k ke around budget hai. Kuch aisa banana jo mast aur simple lage. Photo aur logo main bhej dunga, copy tum likh dena. Domain mere paas hai.",
+  "findings": [
+   [
+    "scope",
+    "confirmed",
+    "landing page",
+    13
+   ],
+   [
+    "features",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "content",
+    "confirmed",
+    "Photo aur logo main bhej dunga",
+    117
+   ],
+   [
+    "content",
+    "confirmed",
+    "copy tum likh dena",
+    149
+   ],
+   [
+    "deadline",
+    "confirmed",
+    "next week tak",
+    34
+   ],
+   [
+    "budget",
+    "confirmed",
+    "20k ke around",
+    49
+   ],
+   [
+    "design",
+    "unclear",
+    "simple",
+    104
+   ],
+   [
+    "design",
+    "unclear",
+    "Kuch aisa",
+    75
+   ],
+   [
+    "design",
+    "unclear",
+    "mast",
+    95
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "confirmed",
+    "Domain mere paas hai",
+    169
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ]
+  ],
+  "questions": [
+   [
+    "features",
+    "What must the product do on day one, and what can wait?",
+    5
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "design",
+    "“simple” means different things to different people. Can you share two or three sites you like, or your brand colours?",
+    3
+   ],
+   [
+    "design",
+    "“Kuch aisa” means different things to different people. Can you share two or three sites you like, or your brand colours?",
+    3
+   ],
+   [
+    "design",
+    "“mast” means different things to different people. Can you share two or three sites you like, or your brand colours?",
+    3
+   ],
+   [
+    "revisions",
+    "How many rounds of revisions are included?",
+    2
+   ]
+  ],
+  "ready": 48,
+  "type": "Landing page",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR LANDING PAGE\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: What must the product do on day one, and what can wait?\n   (Why it matters: Unlisted features turn into surprise work after the quote.)\nA1: \n\nQ2 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA2: \n\nQ3 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA3: \n\nQ4 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA4: \n\nQ5 [Medium]: “simple” means different things to different people. Can you share two or three sites you like, or your brand colours?\n   (You wrote: “simple”)\nA5: \n\nQ6 [Medium]: “Kuch aisa” means different things to different people. Can you share two or three sites you like, or your brand colours?\n   (You wrote: “Kuch aisa”)\nA6: \n\nQ7 [Medium]: “mast” means different things to different people. Can you share two or three sites you like, or your brand colours?\n   (You wrote: “mast”)\nA7: \n\nQ8 [Low]: How many rounds of revisions are included?\n   (Why it matters: Open-ended changes quietly erase the margin.)\nA8: \n",
+  "brief": "# Project brief: Landing page\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** “landing page”\n- **Features:** To be confirmed\n- **Content & assets:** “Photo aur logo main bhej dunga”; “copy tum likh dena”\n- **Deadline:** “next week tak”\n- **Budget:** “20k ke around”\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** “Domain mere paas hai”\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] Pages / screens: “landing page”\n- [ ] To be confirmed: platform / tech\n- [ ] Content & assets: “Photo aur logo main bhej dunga”; “copy tum likh dena”\n- [ ] Deadline: “next week tak”\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: features\n- [ ] To be confirmed: definition of done\n\n## Original request\n> ASAP bhai ek landing page chahiye next week tak. 20k ke around budget hai. Kuch aisa banana jo mast aur simple lage. Photo aur logo main bhej dunga, copy tum likh dena. Domain mere paas hai.\n"
+ },
+ {
+  "text": "Need 3-4 pages by Friday, budget 50k. Photos and logo ready, will send tomorrow. For our customers, mobile-friendly. Hosting is sorted.",
+  "findings": [
+   [
+    "scope",
+    "unclear",
+    "3-4 pages",
+    5
+   ],
+   [
+    "features",
+    "confirmed",
+    "mobile-friendly",
+    100
+   ],
+   [
+    "content",
+    "unclear",
+    "Photos",
+    38
+   ],
+   [
+    "content",
+    "unclear",
+    "logo",
+    49
+   ],
+   [
+    "deadline",
+    "confirmed",
+    "by Friday",
+    15
+   ],
+   [
+    "deadline",
+    "confirmed",
+    "tomorrow",
+    71
+   ],
+   [
+    "budget",
+    "confirmed",
+    "budget 50k",
+    26
+   ],
+   [
+    "design",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "confirmed",
+    "Hosting is sorted",
+    117
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ]
+  ],
+  "questions": [
+   [
+    "scope",
+    "“3-4 pages” is a range, not a fixed count. How many pages or screens should be in scope?",
+    5
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "content",
+    "You mention “Photos”. Who supplies it, in what form, and by when?",
+    4
+   ],
+   [
+    "content",
+    "You mention “logo”. Who supplies it, in what form, and by when?",
+    4
+   ],
+   [
+    "design",
+    "Do you have brand colours, a logo or example sites we should follow?",
+    3
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "revisions",
+    "How many rounds of revisions are included?",
+    2
+   ]
+  ],
+  "ready": 42,
+  "type": "Logo",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR LOGO\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: “3-4 pages” is a range, not a fixed count. How many pages or screens should be in scope?\n   (You wrote: “3-4 pages”)\nA1: \n\nQ2 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA2: \n\nQ3 [High]: You mention “Photos”. Who supplies it, in what form, and by when?\n   (You wrote: “Photos”)\nA3: \n\nQ4 [High]: You mention “logo”. Who supplies it, in what form, and by when?\n   (You wrote: “logo”)\nA4: \n\nQ5 [Medium]: Do you have brand colours, a logo or example sites we should follow?\n   (Why it matters: Taste can’t be inferred, and redesign rounds are costly.)\nA5: \n\nQ6 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA6: \n\nQ7 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA7: \n\nQ8 [Low]: How many rounds of revisions are included?\n   (Why it matters: Open-ended changes quietly erase the margin.)\nA8: \n",
+  "brief": "# Project brief: Logo\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** To be confirmed\n- **Features:** “mobile-friendly”\n- **Content & assets:** To be confirmed\n- **Deadline:** “by Friday”; “tomorrow”\n- **Budget:** “budget 50k”\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** “Hosting is sorted”\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] Responsive layout: “mobile-friendly”\n- [ ] To be confirmed: pages / screens\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] Deadline: “by Friday”; “tomorrow”\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: definition of done\n\n## Original request\n> Need 3-4 pages by Friday, budget 50k. Photos and logo ready, will send tomorrow. For our customers, mobile-friendly. Hosting is sorted.\n"
+ },
+ {
+  "text": "Make a cheap app, maybe with login etc",
+  "findings": [
+   [
+    "scope",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "features",
+    "confirmed",
+    "login",
+    29
+   ],
+   [
+    "content",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "deadline",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "budget",
+    "unclear",
+    "cheap",
+    7
+   ],
+   [
+    "design",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "other",
+    "unclear",
+    "maybe",
+    18
+   ],
+   [
+    "other",
+    "unclear",
+    "etc",
+    35
+   ]
+  ],
+  "questions": [
+   [
+    "scope",
+    "How many pages or screens do you need, and what is each one for?",
+    5
+   ],
+   [
+    "deadline",
+    "What is the deadline, as a date?",
+    5
+   ],
+   [
+    "content",
+    "Who provides the text, images and logo, and by when?",
+    4
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "design",
+    "Do you have brand colours, a logo or example sites we should follow?",
+    3
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "budget",
+    "What is the budget as a number or range? “cheap” can’t be quoted against.",
+    3
+   ]
+  ],
+  "ready": 14,
+  "type": "App",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR APP\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: How many pages or screens do you need, and what is each one for?\n   (Why it matters: A 3-page site and a 12-page site are priced and scheduled very differently.)\nA1: \n\nQ2 [High]: What is the deadline, as a date?\n   (Why it matters: Without a date, “soon” means something different to each side.)\nA2: \n\nQ3 [High]: Who provides the text, images and logo, and by when?\n   (Why it matters: Late or missing content is the most common cause of delay.)\nA3: \n\nQ4 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA4: \n\nQ5 [Medium]: Do you have brand colours, a logo or example sites we should follow?\n   (Why it matters: Taste can’t be inferred, and redesign rounds are costly.)\nA5: \n\nQ6 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA6: \n\nQ7 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA7: \n\nQ8 [Medium]: What is the budget as a number or range? “cheap” can’t be quoted against.\n   (You wrote: “cheap”)\nA8: \n",
+  "brief": "# Project brief: App\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** To be confirmed\n- **Features:** “login”\n- **Content & assets:** To be confirmed\n- **Deadline:** To be confirmed\n- **Budget:** To be confirmed\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** To be confirmed\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] User accounts: “login”\n- [ ] To be confirmed: pages / screens\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] To be confirmed: deadline\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: definition of done\n\n## Original request\n> Make a cheap app, maybe with login etc\n"
+ },
+ {
+  "text": "kal tak ek landing page chahiye, 10k tak, sasta aur simple sa. Domain mere paas hai, 50% advance de dunga",
+  "findings": [
+   [
+    "scope",
+    "confirmed",
+    "landing page",
+    11
+   ],
+   [
+    "features",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "content",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "deadline",
+    "confirmed",
+    "kal tak",
+    0
+   ],
+   [
+    "budget",
+    "confirmed",
+    "10k tak",
+    33
+   ],
+   [
+    "design",
+    "unclear",
+    "simple",
+    52
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "revisions",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "hosting",
+    "confirmed",
+    "Domain mere paas hai",
+    63
+   ],
+   [
+    "payment",
+    "confirmed",
+    "50% advance",
+    85
+   ]
+  ],
+  "questions": [
+   [
+    "features",
+    "What must the product do on day one, and what can wait?",
+    5
+   ],
+   [
+    "content",
+    "Who provides the text, images and logo, and by when?",
+    4
+   ],
+   [
+    "done",
+    "What must be true for you to call this finished and accepted?",
+    4
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "design",
+    "“simple” means different things to different people. Can you share two or three sites you like, or your brand colours?",
+    3
+   ],
+   [
+    "revisions",
+    "How many rounds of revisions are included?",
+    2
+   ]
+  ],
+  "ready": 43,
+  "type": "Landing page",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR LANDING PAGE\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: What must the product do on day one, and what can wait?\n   (Why it matters: Unlisted features turn into surprise work after the quote.)\nA1: \n\nQ2 [High]: Who provides the text, images and logo, and by when?\n   (Why it matters: Late or missing content is the most common cause of delay.)\nA2: \n\nQ3 [High]: What must be true for you to call this finished and accepted?\n   (Why it matters: Without it, “finished” can be argued forever.)\nA3: \n\nQ4 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA4: \n\nQ5 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA5: \n\nQ6 [Medium]: “simple” means different things to different people. Can you share two or three sites you like, or your brand colours?\n   (You wrote: “simple”)\nA6: \n\nQ7 [Low]: How many rounds of revisions are included?\n   (Why it matters: Open-ended changes quietly erase the margin.)\nA7: \n",
+  "brief": "# Project brief: Landing page\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** “landing page”\n- **Features:** To be confirmed\n- **Content & assets:** To be confirmed\n- **Deadline:** “kal tak”\n- **Budget:** “10k tak”\n- **Look & feel:** To be confirmed\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** To be confirmed\n- **Revisions:** To be confirmed\n- **Hosting & domain:** “Domain mere paas hai”\n- **Payment terms:** “50% advance”\n\n## Deliverables checklist\n- [ ] Pages / screens: “landing page”\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] Deadline: “kal tak”\n- [ ] To be confirmed: look & feel\n- [ ] To be confirmed: revisions\n- [ ] To be confirmed: features\n- [ ] To be confirmed: definition of done\n\n## Original request\n> kal tak ek landing page chahiye, 10k tak, sasta aur simple sa. Domain mere paas hai, 50% advance de dunga\n"
+ },
+ {
+  "text": "I want an e-commerce store like amazon.com with payments, 2 rounds of revisions, done when the client signs off",
+  "findings": [
+   [
+    "scope",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "features",
+    "confirmed",
+    "e-commerce",
+    10
+   ],
+   [
+    "content",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "deadline",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "budget",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "design",
+    "confirmed",
+    "like amazon.com",
+    27
+   ],
+   [
+    "platform",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "audience",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "done",
+    "confirmed",
+    "done when the client signs off",
+    81
+   ],
+   [
+    "revisions",
+    "confirmed",
+    "2 rounds of revisions",
+    58
+   ],
+   [
+    "hosting",
+    "missing",
+    "",
+    null
+   ],
+   [
+    "payment",
+    "missing",
+    "",
+    null
+   ]
+  ],
+  "questions": [
+   [
+    "scope",
+    "How many pages or screens do you need, and what is each one for?",
+    5
+   ],
+   [
+    "deadline",
+    "What is the deadline, as a date?",
+    5
+   ],
+   [
+    "content",
+    "Who provides the text, images and logo, and by when?",
+    4
+   ],
+   [
+    "budget",
+    "What budget range do you have in mind?",
+    3
+   ],
+   [
+    "platform",
+    "Is there a platform or tech stack you need, or may I choose?",
+    3
+   ],
+   [
+    "audience",
+    "Who will use it, and what should they be able to do?",
+    3
+   ],
+   [
+    "hosting",
+    "Who provides and pays for the domain and hosting?",
+    2
+   ],
+   [
+    "payment",
+    "How and when will payment be made (deposit, milestones)?",
+    2
+   ]
+  ],
+  "ready": 34,
+  "type": "E-commerce",
+  "sheet": "BRIEFREADY — QUESTIONS FOR YOUR E-COMMERCE\n======================================================\nPlease reply right after each A# line (leave unsure items blank).\n\nQ1 [High]: How many pages or screens do you need, and what is each one for?\n   (Why it matters: A 3-page site and a 12-page site are priced and scheduled very differently.)\nA1: \n\nQ2 [High]: What is the deadline, as a date?\n   (Why it matters: Without a date, “soon” means something different to each side.)\nA2: \n\nQ3 [High]: Who provides the text, images and logo, and by when?\n   (Why it matters: Late or missing content is the most common cause of delay.)\nA3: \n\nQ4 [Medium]: What budget range do you have in mind?\n   (Why it matters: Scope that doesn’t fit the budget is found out too late.)\nA4: \n\nQ5 [Medium]: Is there a platform or tech stack you need, or may I choose?\n   (Why it matters: The platform decides cost, hosting and who can edit the site later.)\nA5: \n\nQ6 [Medium]: Who will use it, and what should they be able to do?\n   (Why it matters: Design and features should follow the real user.)\nA6: \n\nQ7 [Low]: Who provides and pays for the domain and hosting?\n   (Why it matters: Launch day stalls if nobody owns this.)\nA7: \n\nQ8 [Low]: How and when will payment be made (deposit, milestones)?\n   (Why it matters: Agreeing terms first avoids awkward chasing later.)\nA8: \n",
+  "brief": "# Project brief: E-commerce\n\nDraft from the client’s pasted request. Items marked To be confirmed have not been agreed.\n\n## Details\n- **Pages / screens:** To be confirmed\n- **Features:** “e-commerce”\n- **Content & assets:** To be confirmed\n- **Deadline:** To be confirmed\n- **Budget:** To be confirmed\n- **Look & feel:** “like amazon.com”\n- **Platform / tech:** To be confirmed\n- **Audience:** To be confirmed\n- **Definition of done:** “done when the client signs off”\n- **Revisions:** “2 rounds of revisions”\n- **Hosting & domain:** To be confirmed\n- **Payment terms:** To be confirmed\n\n## Deliverables checklist\n- [ ] Payments / ordering: “e-commerce”\n- [ ] To be confirmed: pages / screens\n- [ ] To be confirmed: platform / tech\n- [ ] To be confirmed: content & assets\n- [ ] To be confirmed: deadline\n- [ ] Look & feel: “like amazon.com”\n- [ ] Revisions: “2 rounds of revisions”\n- [ ] Done when: “done when the client signs off”\n\n## Original request\n> I want an e-commerce store like amazon.com with payments, 2 rounds of revisions, done when the client signs off\n"
+ }
+]
